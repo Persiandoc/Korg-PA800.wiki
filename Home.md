@@ -43,3 +43,6 @@ the original cable that designed to connect to the HD
 the schematic of the cable with explanation of the wires 
 
 ![HD cable](https://github.com/Persiandoc/Korg-PA800/assets/149471121/a7f892bd-e5f3-4ace-841b-68201495c76d)
+as you can see the cable essentially is USB cable wit two extra wire that we dont need them (the orange cable is a 5 volt that I use it to install a fan for the system by adding an extra USB bereak out as shown in the picture ) . the end result would be likethis:
+
+![IMG_0872](https://github.com/Persiandoc/Korg-PA800/assets/149471121/9f02d7b5-6b7c-4726-b15d-e32abeb3b15c)
