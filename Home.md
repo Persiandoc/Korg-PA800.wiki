@@ -46,3 +46,14 @@ the schematic of the cable with explanation of the wires
 as you can see the cable essentially is USB cable wit two extra wire that we dont need them (the orange cable is a 5 volt that I use it to install a fan for the system by adding an extra USB bereak out as shown in the picture ) . the end result would be likethis:
 
 ![IMG_0872](https://github.com/Persiandoc/Korg-PA800/assets/149471121/9f02d7b5-6b7c-4726-b15d-e32abeb3b15c)
+
+Now you need to get flash memory and format it and stick it in USB socket that you just build , mount the plastic using 4 small screws as imn picture . Close the case and turn on the keyboard.
+Coagulation you have a new hard drive installed and you can see it by going to media .
+Her eis a picture of the break out and the link to amazon to buy them:
+
+
+![USB breakout](https://github.com/Persiandoc/Korg-PA800/assets/149471121/c30db3d7-af08-4f3c-8697-49d0ad706bca)
+
+
+[USB breakout](https://www.amazon.com/Breakout-Module-Female-Adapter-Pinboard/dp/B09SR549SR/ref=sr_1_1?crid=18IKEPXIW56PD&keywords=Teyleten%2BRobot%2B10Pcs%2BUSB%2B2.0%2BBreakout%2BBoard&qid=1703366440&s=electronics&sprefix=teyleten%2Brobot%2B10pcs%2Busb%2B2.0%2Bbreakout%2Bboard%2Celectronics%2C258&sr=1-1&th=1)
+
