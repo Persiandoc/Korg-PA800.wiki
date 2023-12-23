@@ -14,9 +14,23 @@ First thing you need to have a copy of service manual for Krog PA800
 
 [korg_pa800_sm.pdf](https://github.com/Persiandoc/Korg-PA800/files/13557135/korg_pa800_sm.pdf)
 
+
+
+
 I am also going to post the service manual for KORG PAx2Pro that might come handy for some clarification as these two models have lot o similarity.
 
 
 
 
 [korg_pa2x_pro_orgen_sm (1).pdf](https://github.com/Persiandoc/Korg-PA800/files/13557387/korg_pa2x_pro_orgen_sm.1.pdf)
+
+UPGRADING MEMORY
+
+Before explaining how to install had drive , you need to know how to open the keyboard case. These two videos show you how to open the case.(matter of fact they explain how to install a 256 MB internal memory that we are later going to explain here later)
+
+[Korg pa800 256mb upgrading manuel](https://www.youtube.com/watch?v=STD_qooo18k&t=1s)
+
+[KORG PA800 256MB UPGRADE](https://www.youtube.com/watch?v=q7COMLEqN70)
+
+The first thing you need to do to upgrade memory is to install a hard internal drive.
+The Korg PA800 has an option to install an internal hard drive. 
