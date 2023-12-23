@@ -33,4 +33,13 @@ Before explaining how to install had drive , you need to know how to open the ke
 [KORG PA800 256MB UPGRADE](https://www.youtube.com/watch?v=q7COMLEqN70)
 
 The first thing you need to do to upgrade memory is to install a hard internal drive.
-The Korg PA800 has an option to install an internal hard drive. 
+The Korg PA800 has an option to install an internal hard drive. There is a cable that designed to connect to a korg kit for hard drive. But you dont need a Korg kit all you need is a flash memory and piece of hard plastic to mount the flash memory on it.You need to cut the connector at the end of cable and connect he wires to USb break out.
+here is some  pictures that shows how is done:
+
+the original cable that designed to connect to the HD
+
+![HD cable  actual](https://github.com/Persiandoc/Korg-PA800/assets/149471121/3ef405a6-a28e-4181-bf61-39a3e19bbf7d)
+
+the schematic of the cable with explanation of the wires 
+
+![HD cable](https://github.com/Persiandoc/Korg-PA800/assets/149471121/a7f892bd-e5f3-4ace-841b-68201495c76d)
