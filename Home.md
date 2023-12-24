@@ -57,3 +57,15 @@ Her eis a picture of the break out and the link to amazon to buy them:
 
 [USB breakout](https://www.amazon.com/Breakout-Module-Female-Adapter-Pinboard/dp/B09SR549SR/ref=sr_1_1?crid=18IKEPXIW56PD&keywords=Teyleten%2BRobot%2B10Pcs%2BUSB%2B2.0%2BBreakout%2BBoard&qid=1703366440&s=electronics&sprefix=teyleten%2Brobot%2B10pcs%2Busb%2B2.0%2Bbreakout%2Bboard%2Celectronics%2C258&sr=1-1&th=1)
 
+The next step is to install the 256 MB RAm as described in those two videos that posted earlier .
+You can buy the RAM on Ebay , the address:
+
+
+[Korg 256 MB RAM module ](https://www.ebay.com/itm/295427750115)
+
+After installing the new RAM , your device still doesn't show that and you need to install the new software 
+Download this file 
+
+
+
+
