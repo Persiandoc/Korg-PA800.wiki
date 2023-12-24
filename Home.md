@@ -64,7 +64,24 @@ You can buy the RAM on Ebay , the address:
 [Korg 256 MB RAM module ](https://www.ebay.com/itm/295427750115)
 
 After installing the new RAM , your device still doesn't show that and you need to install the new software 
-Download this file 
+Download this file:
+
+https://drive.google.com/file/d/1TkkXK3KZ6e9f-W88EEKHB8QvBnCBwb-e/view
+
+download the file and unpack it , it has 3 file in package. Unzip it on flash memory
+these 3 files are 
+
+1-Pa800_Format.pkg
+
+2-Pa800_os_res_v202.pkg
+
+3-KORG PA800 256MB RAM OS v2.02.pkg
+
+The first file is to format your device , the second file installs the reset factory file from korg and the third file is the OS for 256 OS.
+Un pack these three file on a formatted flash memory and insert the flash in turn off PA800 , then turn on the keyboard and press Intro1 button and start with first file (formatting your keyboard. After you finished the formatting turn off the keyboard and turn it on and press Inro1 button the execute the second file after finishing the installation repeat the process and execute the third file . After finishing installing the third file turn off the device and turn on again at this junction your keyboard now showing 256 MB RAM and you  can use it now!
+
+
+
 
 
 
